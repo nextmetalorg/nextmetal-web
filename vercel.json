@@ -1,0 +1,13 @@
+{
+  "framework": "vite",
+  "functions": {
+    "api/**/*.ts": {
+      "maxDuration": 30,
+      "memory": 1024
+    }
+  },
+
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
